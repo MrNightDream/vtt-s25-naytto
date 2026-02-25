@@ -1,0 +1,448 @@
+@font-face {
+    font-family: 'Open Sans';
+    src: url(resurssit/OpenSans.ttf);
+}
+
+:root {
+    --väri-otsikko: #000000;
+    --väri-etusivu-ylä: #dadbf1;
+    --väri-sininen: #4C5FD5;
+    --väri-pyyntö-nappi: #191A1B;
+    --väri-valkoinen: #fff;
+    --korkeus-otsikko: 88px;
+    --korkeus-etusivu: 1400px;
+    --korkeus-etusivu-ylä: 400px;
+    --korkeus-etusivu-ala: 1000px;
+    --korkeus-alatunniste: 400px;
+    --laatikko-kulma-pehmennys: 6px;
+    --kirjaisin-suku-yleinen: 'Open Sans';
+    --kirjaisin-koko-yleinen: 24px;
+    --kirjaisin-koko-alalista-sisalto: 16px;
+    --kirjaisin-koko-etusivu-otsikko: 72px;
+    --kirjaisin-koko-etusivu-linkki: 20px;
+    --kirjaisin-linja-väli: 32px; 
+    --kirjautumisnappi-leveys: 140px;
+    --kirjautumisnappi-korkeus: 50px;
+    --pyyntonappi-leveys: 225px;
+    --pyyntonappi-korkeus: 50px;
+    --hakukentta-korkeus: 50px;
+    --hakukentta-leveys: 260px;
+    --etusivu-lista-kuva-leveys: 88px;
+    --etusivu-lista-kuva-korkeus: 88px;
+    --rajaero-hakukentta: 12px;
+    --väli: 10px;
+    --väli-05: 5px;
+    --väli-x2: 20px;
+    --väli-x4: 40px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: var(--kirjaisin-suku-yleinen);
+    font-size: var(--kirjaisin-koko-yleinen);
+}
+
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.apu {
+    display: flex;
+    position: fixed;
+    background-color: var(--väri-sininen);
+    width: 108px;
+    height: 45px;
+    border-radius: 14000px;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+    color: var(--väri-valkoinen);
+    border-width: 0px;
+    gap: var(--väli-05);
+    right: 20;
+    bottom: 16;
+    font-weight: bold;
+    font-size: var(--kirjaisin-koko-alalista-sisalto);
+    cursor: pointer;
+}
+
+.projekti__banneri {
+    display: flex;
+    background-color: green;
+}
+
+.otsikko {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--väri-otsikko);
+    align-items: center;
+    height: var(--korkeus-otsikko);
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+.otsikko__tavarat {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 90%;
+    height: var(--korkeus-otsikko);
+    padding-top: 17px;
+    padding-bottom: 17px;
+}
+
+.otsikko__teksti {
+    font-size: var(--kirjaisin-koko-yleinen);
+    color: var(--väri-valkoinen);
+    align-self: center;
+    cursor: pointer;
+}
+
+.otsikko__ryhma {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 30%;
+}
+
+.logo__kuva {
+    display: flex;
+    width: 32px;
+    height: 32px;
+}
+
+.apukeskus {
+    padding-left: 13px;
+    margin-left: 13px;
+    border-left: 2px solid var(--väri-valkoinen);
+    min-width: 180px;
+}
+
+
+.napit__ja__haku {
+    display: flex;
+    flex-direction: row;
+    gap: var(--väli-x2);
+    width: 70%;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.haku {
+    width: var(--hakukentta-leveys);
+    height: var(--hakukentta-korkeus);
+    border-radius: var(--laatikko-kulma-pehmennys);
+    border-width: 0px;
+    font-size: 20px;
+    padding-left: var(--rajaero-hakukentta);
+}
+
+.haku__valkoinen {
+    position: relative;
+    width: 80%;
+    height: 65px;
+    border-radius: var(--laatikko-kulma-pehmennys);
+    border-width: solid 1px;
+    background-color: var(--väri-valkoinen);
+    font-size: var(--kirjaisin-koko-yleinen);
+    padding-left: var(--rajaero-hakukentta);
+}
+
+.napit {
+    display: flex;
+    gap: var(--väli-x2);
+    text-align: center;
+}
+
+.nappi {
+    display: flex;
+    border-radius: var(--laatikko-kulma-pehmennys);
+    font-size: var(--kirjaisin-koko-yleinen);
+    align-items: center;
+    justify-content: center;
+}
+
+.pyynto__nappi {
+    display: flex;
+    width: var(--pyyntonappi-leveys);
+    height: var(--pyyntonappi-korkeus);
+    background-color: var(--väri-pyyntö-nappi);
+    color: var(--väri-valkoinen);
+    border: solid 1px;
+    cursor: pointer;
+}
+
+.kirjautuminen__nappi {
+    display: flex;
+    width: var(--kirjautumisnappi-leveys);
+    height: var(--kirjautumisnappi-korkeus);
+    background-color: var(--väri-sininen);
+    color: var(--väri-valkoinen);
+    border-width: 0px;
+    cursor: pointer;
+}
+
+.kirjautuminen__nappi:hover {
+    background-color: var(--väri-valkoinen);
+    color: var(--väri-otsikko);
+}
+
+.haku__ikoni {
+    display: none;
+    background-color: transparent;
+
+}
+
+.hamburger__menu {
+    display: none;
+}
+
+.etusivu {
+    display: flex;
+    flex-direction: column;
+}
+
+.etusivu__yla {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--väri-etusivu-ylä);
+    height: var(--korkeus-etusivu-ylä);
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.etusivu__yla__sisalto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    top: 180px;
+    width: 90%;
+    gap: var(--väli-x2);
+}
+
+.etusivu__yla__teksti {
+    display: flex;
+    font-size: var(--kirjaisin-koko-etusivu-otsikko);
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.etusivu__haku {
+    display: flex;
+    position: relative;
+    width: 55%;
+    height: 65px;
+    border-radius: var(--laatikko-kulma-pehmennys);
+    border-width: solid 1px;
+    font-size: var(--kirjaisin-koko-yleinen);
+    padding-left: var(--rajaero-hakukentta);
+}
+
+.etusivu__ala {
+    display: flex;
+    width: 100%;
+}
+
+.etusivu__ala__lista {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    padding-top: 150px;
+    padding-right: 10%;
+    padding-left: 10%;
+    align-self: center;
+    justify-content: flex-start;
+    align-items: flex-start;
+    
+}
+
+.etusivu__ala__lista__tavara {
+    display: flex;
+    position: relative;
+    flex-wrap: nowrap;
+    list-style: none;
+    width: 50%;
+    height: 300px;
+    padding-right: 25px;
+}
+
+.linkki {
+    display: flex;
+    color: var(--väri-sininen);
+    cursor: pointer;
+    font-size: var(--kirjaisin-koko-etusivu-linkki);
+}
+
+.etusivu__lista__otsikko {
+    display: flex;
+    font-weight: bold;
+}
+
+.etusivu__ala__lista__tavara__teksti {
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    gap: 15px;
+}
+
+.lista__kuva {
+    display: flex;
+    background-color: black;
+    width: var(--etusivu-lista-kuva-leveys);
+    height: var(--etusivu-lista-kuva-korkeus);
+    margin-right: 30px;
+}
+
+.tavara__teksti {
+    display: flex;
+    font-size: var(--kirjaisin-koko-yleinen);
+    line-height: var(--kirjaisin-linja-väli);
+}
+
+.alatunniste {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: var(--väri-otsikko);
+    padding-bottom: 50px;
+    width: 100%;
+    min-height: var(--korkeus-alatunniste);
+}
+
+.alatunniste__leveys {
+    display: flex;
+    width: 1500px;
+    justify-content: center;
+}
+
+.alatunniste__sisalto {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    padding-inline: 0%;
+    padding-top: 30px;
+    gap: 60px;
+    justify-content: center;
+}
+
+.alatunniste__lista {
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    gap: var(--väli-05);
+    width: 180px;
+}
+
+.alatunniste__oikeudentekijat {
+    display: flex;
+    flex-direction: column;
+    font-size: var(--kirjaisin-koko-yleinen);
+    top: 150px;
+    padding-top: 200px;
+    padding-left: var(--väli-x4);
+}
+
+.alatunniste__lista__otsikko {
+    display: flex;
+    font-weight: bold;
+    font-size: var(--kirjaisin-koko-yleinen);
+    color: var(--väri-valkoinen);
+    padding-bottom: var(--väli);
+}
+
+.alatunniste__lista__otsikko__kontakti {
+    display: flex;
+    font-weight: bold;
+    font-size: var(--kirjaisin-koko-alalista-sisalto);
+    color: var(--väri-valkoinen);
+    padding-top: var(--väli-x2);
+    padding-bottom: 3px;
+}
+
+.alatunniste__lista__sisalto {
+    display: flex;
+    flex-direction: column;
+    font-size: var(--kirjaisin-koko-alalista-sisalto);
+    color: var(--väri-valkoinen);
+}
+
+.logo__kuva__oikeudentekijat {
+    display: flex;
+    width: 60px;
+    height: 60px;
+    padding-bottom: var(--väli-x2);
+}
+
+.alatunniste__lista__sisalto__oikeudentekijat {
+    display: flex;
+    font-size: 20px;
+    color: var(--väri-valkoinen);
+}
+
+@media (max-width: 1200px) {
+    .kirjautuminen__nappi {
+        display: none;
+    }
+    
+    .napit__ja__haku {
+        width: 15%;
+    }
+
+    .pyynto__nappi {
+        display: none;
+    }
+
+    .haku {
+        display: none;
+    }
+
+    .haku__ikoni {
+        display: flex;
+    }
+
+    .hamburger__menu {
+        display: flex;
+    }
+}
+
+@media (max-width: 1000px) {
+    .etusivu__ala__lista__tavara {
+        width: 100%;
+        min-width: 100%;
+        max-width: 100%;
+        height: unset;
+        padding-bottom: var(--väli-x4);
+    }
+
+    .alatunniste {
+        padding-left: var(--väli);
+    }
+
+    .alatunniste__sisalto {
+        width: 50%;
+    }
+}
+
+@media (max-width:800px) {
+    .alatunniste__lista {
+        width: 50%;
+    }
+}
+
+@media (max-width:600px) {
+    .alatunniste__lista {
+        width: 100%;
+        padding-left: var(--väli-x2);
+    }
+}
